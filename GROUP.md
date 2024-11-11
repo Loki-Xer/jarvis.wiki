@@ -1,4 +1,4 @@
-# Group Section
+# WELCOME
 
 welcome message example
 
