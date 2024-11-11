@@ -1,4 +1,4 @@
-# WELCOME
+WELCOME
 
 welcome message example how to use
 
@@ -9,7 +9,7 @@ welcome message example how to use
         &size    : To fetch member of participent in a group
         For link just put the link which u want to use
 
-Example 1: .welcome 
+# Example 1: .welcome 
                  &pp
                  &gname
                  &mention hy
@@ -18,7 +18,7 @@ Example 1: .welcome
 
 
 
-Example 2: .welcome 
+# Example 2: .welcome 
                  &gname
                  &mention hy
                  &desc
