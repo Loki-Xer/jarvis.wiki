@@ -1,6 +1,6 @@
 ### MENTION MESSAGE
 
-welcome message example how to use just copy and past edit name and link according to your 
+Mention message example how to use just copy and past edit name and link according to your 
 
         . mention https://telegra.ph/file/7bcb530c27dff461bb390.mp4
                   https://telegra.ph/file/b25255783f58478a2de11.mp4
